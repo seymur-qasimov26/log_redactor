@@ -260,3 +260,8 @@ final redactor = Redactor(
 ## License
 
 MIT
+
+
+## Author
+
+Created with ❤️ by [Seymur Qasimov](https://github.com/seymur-qasimov26)

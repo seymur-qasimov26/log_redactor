@@ -2,7 +2,7 @@ name: log_redactor
 description: >-
   Redacts tokens, JWTs, passwords, emails, phone and card numbers from log
   lines, plus a print zone that scrubs or silences output. Pure Dart.
-version: 0.1.0
+version: 0.1.1
 homepage: https://github.com/seymur-qasimov26/log_redactor
 repository: https://github.com/seymur-qasimov26/log_redactor
 issue_tracker: https://github.com/seymur-qasimov26/log_redactor/issues
